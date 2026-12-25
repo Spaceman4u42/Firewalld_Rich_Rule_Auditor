@@ -1,2 +1,3 @@
-# Firewalld_Rich_Rule_Auditor
-Auto-verified micro_utility.
+# Firewalld Rich Rule Auditor
+
+Audits `firewall-cmd --list-all-zones` rich rules across Fedora Atomic, Bazzite, and RHEL.
