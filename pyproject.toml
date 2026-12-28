@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "firewalld-rich-rule-auditor"
+version = "1.0.0"
+readme = "README.md"
+requires-python = ">=3.9"
+description = "Firewalld_Rich_Rule_Auditor"
+[project.scripts]
+firewalld-rich-rule-auditor = "firewalld_rich_rule_auditor:main"
+[project.urls]
+Homepage = "https://github.com/Spaceman4u42/Firewalld_Rich_Rule_Auditor"
+Storefront = "https://Spaceman4u42.github.io"
+Funding = "https://paypal.me/JonathanDurbin111"
+Sponsor = "https://github.com/sponsors/Spaceman4u42"
